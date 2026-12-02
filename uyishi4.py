@@ -1,1 +1,1 @@
-print("hello ogabek")
+print("hello otabek")
